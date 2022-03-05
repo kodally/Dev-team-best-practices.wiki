@@ -1,1 +1,1 @@
-made with ![legendary awesomeness](https://user-images.githubusercontent.com/98451367/156900009-58581865-a7d5-41f9-80e4-e1fd423e0d69.jpg) by the legendary coders of awesomeness
+proposed with love by the legendary coders of awesomeness
